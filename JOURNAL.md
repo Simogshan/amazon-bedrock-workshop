@@ -1,1 +1,3 @@
+# Amazon Bedrock Workshop
 
+## Prerequisites

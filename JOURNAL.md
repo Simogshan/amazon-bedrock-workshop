@@ -3,4 +3,5 @@
 ## Prerequisites
 
 ### Steps
-1. 
+
+## Module 01 : Amazon Bedrock Console : December 14,2026
